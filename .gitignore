@@ -1,6 +1,5 @@
 # Config
 .idx/*
-.vscode/*
 *-lock.*
 bun.lockb
 
@@ -8,7 +7,6 @@ bun.lockb
 /node_modules/
 
 # dotenv environment variables file
-.env
 
 # Distribution
 dist
@@ -20,3 +18,4 @@ dist
 data
 import.js
 search.js
+config.bat
